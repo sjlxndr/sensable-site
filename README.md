@@ -23,3 +23,10 @@ GitHub Pages serves `main` from the repository root; `CNAME` names the domain. D
 | `www.sensable.fyi` | `CNAME` | `sjlxndr.github.io` |
 
 Turn on **Enforce HTTPS** under Settings → Pages once GitHub has issued the certificate.
+
+## Positioning
+
+- The page presents Sensable as an extensible, self-hosted platform for sensors on any radio, not
+  as a Zigbee app (owner, 2026-12-10). Zigbee is the first transport.
+- A transport, panel kind or designation type that Sensable has not shipped is shown as planned,
+  never as available. The plan is Sensable's `docs/specs/transports.md`.
