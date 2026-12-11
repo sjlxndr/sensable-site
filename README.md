@@ -30,5 +30,9 @@ Turn on **Enforce HTTPS** under Settings → Pages once GitHub has issued the ce
   as a Zigbee app (owner, 2026-12-10). Zigbee is the first transport.
 - A transport, panel kind or designation type that Sensable has not shipped is shown as planned,
   never as available. The plan is Sensable's `docs/specs/transports.md`.
-- No copy raises a worry only to answer it, such as calling out the first deployment's use and
-  then saying nothing depends on it (owner, 2026-12-10).
+- No copy raises a worry only to answer it. The greenhouse can be shown; what is ruled out is
+  hedging about it, such as "nothing is greenhouse-specific" (owner, 2026-12-10).
+- The page names its reader: someone looking after a greenhouse, barn, workshop, cabin or server
+  closet who wants to know when something goes wrong.
+- Home Assistant is mentioned only as not needed. The page makes no comparison with it
+  (owner, 2026-12-10).
