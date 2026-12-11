@@ -30,3 +30,5 @@ Turn on **Enforce HTTPS** under Settings → Pages once GitHub has issued the ce
   as a Zigbee app (owner, 2026-12-10). Zigbee is the first transport.
 - A transport, panel kind or designation type that Sensable has not shipped is shown as planned,
   never as available. The plan is Sensable's `docs/specs/transports.md`.
+- No copy raises a worry only to answer it, such as calling out the first deployment's use and
+  then saying nothing depends on it (owner, 2026-12-10).
