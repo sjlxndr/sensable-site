@@ -151,9 +151,9 @@ footer a{color:#dfeee7}
     <a class="brand" href="#top" id="top"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0f1416"/><path d="M16 9 9 22h14z" fill="none" stroke="#5fd3a8" stroke-width="2.6" stroke-linejoin="round"/><circle cx="16" cy="9" r="4.2" fill="#5fd3a8"/><circle cx="9" cy="22" r="4.2" fill="#5fd3a8"/><circle cx="23" cy="22" r="4.2" fill="#5fd3a8"/><circle cx="16" cy="18" r="1.8" fill="#e8eeeb"/></svg>Sensable</a>
     <div class="links">
       <a href="#features">Features</a>
+      <a href="#try">Try it</a>
       <a href="#extend">Extend</a>
       <a href="#how">How it works</a>
-      <a href="#try">Try it</a>
       <a href="#hardware">Hardware</a>
       <a class="keep" href="#start">Get started</a>
     </div>
@@ -162,7 +162,7 @@ footer a{color:#dfeee7}
   <div class="head">
     <div class="copy">
       <h1>The sensor platform you host and extend</h1>
-      <p class="lede">Sensable is a self-hosted, extensible platform for wireless sensors and switches: charts, alerts that don't nag, automation rules and a phone app, with sign-in and HTTPS done for you. Radios, panels and device types are plug-ins, so it grows with your hardware. Zigbee works today. No Home Assistant required.</p>
+      <p class="lede">Know the moment something goes wrong in your greenhouse, barn, workshop, cabin or server closet. Sensable runs on your own hardware, is designed for mobile, and needs no Home Assistant.</p>
       <div class="cta">
         <a class="btn primary" href="#start">Get started</a>
         <a class="btn ghost" href="https://github.com/sjlxndr/sensable">Source on GitHub</a>
@@ -191,15 +191,59 @@ footer a{color:#dfeee7}
   <section class="band" id="features" aria-labelledby="f-h">
     <div class="in">
       <p class="kicker">What it does</p>
-      <h2 id="f-h">Everything a small site needs to keep an eye on its sensors</h2>
+      <h2 id="f-h">Everything you need to keep watch while you're away</h2>
       <div class="feats">
-        <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><circle cx="14" cy="27" r="4" fill="var(--accent)"/><circle cx="30" cy="27" r="4" fill="var(--accent)"/><circle cx="22" cy="14" r="4" fill="var(--accent)"/><path d="M14 27 22 14 30 27Z" fill="none" stroke="var(--accent)" stroke-width="2"/></svg><div><h3>Devices show what they report</h3><p>Devices are discovered automatically. Temperature and humidity sensors get charts and alerts out of the box; plugs, valves and other sensors show whatever they report, with no code changes. An admin can correct any property's label, unit or range for one device.</p></div></div>
+        <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><circle cx="14" cy="27" r="4" fill="var(--accent)"/><circle cx="30" cy="27" r="4" fill="var(--accent)"/><circle cx="22" cy="14" r="4" fill="var(--accent)"/><path d="M14 27 22 14 30 27Z" fill="none" stroke="var(--accent)" stroke-width="2"/></svg><div><h3>Add a sensor, see its readings</h3><p>Devices are discovered automatically. Temperature and humidity sensors get charts and alerts out of the box; plugs, valves and other sensors show whatever they report, with no code changes. An admin can correct any property's label, unit or range for one device.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><path d="M14 28h16l-2-3v-6a6 6 0 0 0-12 0v6z" fill="var(--accent)"/><circle cx="22" cy="31" r="2.5" fill="var(--accent)"/></svg><div><h3>Alerts that don't nag</h3><p>Thresholds on any reading, plus offline, stale and low-battery alerts. Each has a hold time, hysteresis and re-notify limits, and can be tuned or turned off per device. Whoever handles one acknowledges it, which stops the reminders for everyone.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><rect x="11" y="18" width="14" height="8" rx="4" fill="none" stroke="var(--accent)" stroke-width="2.5"/><circle cx="21" cy="22" r="2.6" fill="var(--accent)"/><path d="M28 15l5 7-5 7" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Automation rules</h3><p>Switch a plug from sensor readings: "On when Thermometer Lower below 55 °F". Choose which value wins when rules disagree and a fallback for when a sensor goes quiet. Switching it by hand pauses its rules, for an hour by default.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><rect x="15" y="9" width="14" height="26" rx="3" fill="none" stroke="var(--accent)" stroke-width="2.5"/><circle cx="29" cy="12" r="4" fill="var(--amber)"/></svg><div><h3>A phone app with push</h3><p>An installable web app with push notifications. Works on Android, and on iPhone and iPad once added to the Home Screen (iOS 16.4 or later). No app store involved.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><path d="M22 9l10 4v8c0 7-5 11-10 13-5-2-10-6-10-13v-8z" fill="var(--accent)"/><path d="M17 22l4 4 6-7" fill="none" stroke="var(--bg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Safe to put on the Internet</h3><p>Sign in with Google, GitHub, Microsoft or any OpenID Connect provider, against an email allowlist, over automatic HTTPS. Your devices and readings are shown only to signed-in people on your list.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><path d="M13 17l6 5-6 5" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 28h9" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg><div><h3>One command to run it</h3><p><code>./sensable</code> sets up, starts, backs up and restores the whole stack, Zigbee network key included. Upgrades go in beside the running app and switch over, with a way back.</p></div></div>
       </div>
+    </div>
+  </section>
+
+  <section class="band route" id="try" aria-labelledby="t-h">
+    <div class="in two">
+      <div>
+        <p class="kicker">Try it first</p>
+        <h2 id="t-h">Run it before the hardware arrives</h2>
+        <p class="lede">With the dev profile on, a simulator publishes realistic Zigbee2MQTT traffic for three devices. Push a reading out of range, take a device offline or press a plug's button, and watch the alerts, rules and notifications respond.</p>
+        <ul class="list">
+          <li>Keep <code>COMPOSE_PROFILES=dev</code> in <code>.env</code></li>
+          <li>Start the stack with <code>./sensable up</code></li>
+          <li>Inject faults with <code>./sensable sim</code></li>
+        </ul>
+      </div>
+      <div class="code"><div class="bar"><span>Simulator</span><button type="button" data-copy="sim">Copy</button></div><pre id="sim"><span class="c"># force a reading</span>
+./sensable sim set greenhouse_th temperature 2
+<span class="c"># device goes offline</span>
+./sensable sim offline greenhouse_plug
+<span class="c"># someone presses the plug's button</span>
+./sensable sim switch greenhouse_plug
+<span class="c"># back to normal</span>
+./sensable sim clear greenhouse_th</pre></div>
+    </div>
+  </section>
+
+  <section class="band" id="start" aria-labelledby="s-h">
+    <div class="in two">
+      <div>
+        <p class="kicker">Get started</p>
+        <h2 id="s-h">Up in four steps</h2>
+        <ol class="steps">
+          <li><div><h3>Clone it</h3><p>On the host that will hold the coordinator.</p></div></li>
+          <li><div><h3>Copy the two example files</h3><p><code>.env</code> holds the domain, TLS mode, sign-in provider and Zigbee settings; <code>config/sensable.yaml</code> holds your admins and users, locations and alert rules. Both are fully commented.</p></div></li>
+          <li><div><h3>Start it</h3><p><code>./sensable up</code> checks the config, generates secrets and starts everything. It refuses to start, with a clear message, if something is missing.</p></div></li>
+          <li><div><h3>Pair your devices</h3><p><code>./sensable pair</code> lets new Zigbee devices join for two minutes. The hardware-day runbook walks through the first time.</p></div></li>
+        </ol>
+      </div>
+      <div class="code"><div class="bar"><span>Quick start</span><button type="button" data-copy="qs">Copy</button></div><pre id="qs">git clone https://github.com/sjlxndr/sensable.git
+cd sensable
+cp .env.example .env
+cp config/sensable.example.yaml config/sensable.yaml
+$EDITOR .env config/sensable.yaml
+./sensable up</pre></div>
     </div>
   </section>
 
@@ -250,30 +294,7 @@ footer a{color:#dfeee7}
     </div>
   </section>
 
-  <section class="band route" id="try" aria-labelledby="t-h">
-    <div class="in two">
-      <div>
-        <p class="kicker">Try it first</p>
-        <h2 id="t-h">Run it before the hardware arrives</h2>
-        <p class="lede">With the dev profile on, a simulator publishes realistic Zigbee2MQTT traffic for three devices. Push a reading out of range, take a device offline or press a plug's button, and watch the alerts, rules and notifications respond.</p>
-        <ul class="list">
-          <li>Keep <code>COMPOSE_PROFILES=dev</code> in <code>.env</code></li>
-          <li>Start the stack with <code>./sensable up</code></li>
-          <li>Inject faults with <code>./sensable sim</code></li>
-        </ul>
-      </div>
-      <div class="code"><div class="bar"><span>Simulator</span><button type="button" data-copy="sim">Copy</button></div><pre id="sim"><span class="c"># force a reading</span>
-./sensable sim set greenhouse_th temperature 2
-<span class="c"># device goes offline</span>
-./sensable sim offline greenhouse_plug
-<span class="c"># someone presses the plug's button</span>
-./sensable sim switch greenhouse_plug
-<span class="c"># back to normal</span>
-./sensable sim clear greenhouse_th</pre></div>
-    </div>
-  </section>
-
-  <section class="band" id="hardware" aria-labelledby="hw-h">
+  <section class="band route" id="hardware" aria-labelledby="hw-h">
     <div class="in two">
       <div>
         <p class="kicker">Hardware</p>
@@ -301,32 +322,11 @@ footer a{color:#dfeee7}
     </div>
   </section>
 
-  <section class="band route" id="start" aria-labelledby="s-h">
-    <div class="in two">
-      <div>
-        <p class="kicker">Get started</p>
-        <h2 id="s-h">Up in four steps</h2>
-        <ol class="steps">
-          <li><div><h3>Clone it</h3><p>On the host that will hold the coordinator.</p></div></li>
-          <li><div><h3>Copy the two example files</h3><p><code>.env</code> holds the domain, TLS mode, sign-in provider and Zigbee settings; <code>config/sensable.yaml</code> holds your admins and users, locations and alert rules. Both are fully commented.</p></div></li>
-          <li><div><h3>Start it</h3><p><code>./sensable up</code> checks the config, generates secrets and starts everything. It refuses to start, with a clear message, if something is missing.</p></div></li>
-          <li><div><h3>Pair your devices</h3><p><code>./sensable pair</code> lets new Zigbee devices join for two minutes. The hardware-day runbook walks through the first time.</p></div></li>
-        </ol>
-      </div>
-      <div class="code"><div class="bar"><span>Quick start</span><button type="button" data-copy="qs">Copy</button></div><pre id="qs">git clone https://github.com/sjlxndr/sensable.git
-cd sensable
-cp .env.example .env
-cp config/sensable.example.yaml config/sensable.yaml
-$EDITOR .env config/sensable.yaml
-./sensable up</pre></div>
-    </div>
-  </section>
-
   <section class="band" aria-labelledby="sec-h">
     <div class="in two">
       <div>
         <p class="kicker">Security</p>
-        <h2 id="sec-h">Fails closed by design</h2>
+        <h2 id="sec-h">Only the people you invite can see it</h2>
         <p class="lede">Pomerium is the only thing exposed to the Internet. Reaching the app from outside your home needs a domain and one of: forwarded ports 80 and 443, a free Cloudflare account, or a reverse proxy you already run.</p>
       </div>
       <ul class="list">
