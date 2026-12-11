@@ -193,9 +193,9 @@ footer a{color:#dfeee7}
       <div class="feats">
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><circle cx="14" cy="27" r="4" fill="var(--accent)"/><circle cx="30" cy="27" r="4" fill="var(--accent)"/><circle cx="22" cy="14" r="4" fill="var(--accent)"/><path d="M14 27 22 14 30 27Z" fill="none" stroke="var(--accent)" stroke-width="2"/></svg><div><h3>Any Zigbee2MQTT device</h3><p>Devices are discovered automatically. Temperature and humidity sensors get charts and alerts out of the box; plugs, valves and other sensors show whatever they report, with no code changes.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><path d="M14 28h16l-2-3v-6a6 6 0 0 0-12 0v6z" fill="var(--accent)"/><circle cx="22" cy="31" r="2.5" fill="var(--accent)"/></svg><div><h3>Alerts that don't nag</h3><p>Thresholds on any reading, plus offline, stale and low-battery alerts. Each has a hold time, hysteresis and re-notify limits, and can be tuned or turned off per device. Whoever handles one acknowledges it, which stops the reminders for everyone.</p></div></div>
-        <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><rect x="11" y="18" width="14" height="8" rx="4" fill="none" stroke="var(--accent)" stroke-width="2.5"/><circle cx="21" cy="22" r="2.6" fill="var(--accent)"/><path d="M28 15l5 7-5 7" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Automation rules</h3><p>Switch a plug from sensor readings: "On when Thermometer Lower below 55 °F". Choose which value wins when rules disagree and a fallback for when a sensor goes quiet. Switching it by hand pauses its rules for an hour.</p></div></div>
+        <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><rect x="11" y="18" width="14" height="8" rx="4" fill="none" stroke="var(--accent)" stroke-width="2.5"/><circle cx="21" cy="22" r="2.6" fill="var(--accent)"/><path d="M28 15l5 7-5 7" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Automation rules</h3><p>Switch a plug from sensor readings: "On when Thermometer Lower below 55 °F". Choose which value wins when rules disagree and a fallback for when a sensor goes quiet. Switching it by hand pauses its rules, for an hour by default.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><rect x="15" y="9" width="14" height="26" rx="3" fill="none" stroke="var(--accent)" stroke-width="2.5"/><circle cx="29" cy="12" r="4" fill="var(--amber)"/></svg><div><h3>A phone app with push</h3><p>An installable web app with push notifications. Works on Android, and on iPhone and iPad once added to the Home Screen (iOS 16.4 or later). No app store involved.</p></div></div>
-        <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><path d="M22 9l10 4v8c0 7-5 11-10 13-5-2-10-6-10-13v-8z" fill="var(--accent)"/><path d="M17 22l4 4 6-7" fill="none" stroke="var(--bg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Safe to put on the Internet</h3><p>Sign in with Google, GitHub, Microsoft or any OpenID Connect provider, against an email allowlist, over automatic HTTPS. Nothing reaches the app without a verified identity.</p></div></div>
+        <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><path d="M22 9l10 4v8c0 7-5 11-10 13-5-2-10-6-10-13v-8z" fill="var(--accent)"/><path d="M17 22l4 4 6-7" fill="none" stroke="var(--bg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Safe to put on the Internet</h3><p>Sign in with Google, GitHub, Microsoft or any OpenID Connect provider, against an email allowlist, over automatic HTTPS. Your devices and readings are shown only to signed-in people on your list.</p></div></div>
         <div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--panel)"/><path d="M13 17l6 5-6 5" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 28h9" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg><div><h3>One command to run it</h3><p><code>./sensable</code> sets up, starts, backs up and restores the whole stack, Zigbee network key included. Upgrades go in beside the running app and switch over, with a way back.</p></div></div>
       </div>
     </div>
@@ -205,7 +205,7 @@ footer a{color:#dfeee7}
     <div class="in">
       <p class="kicker">How it works</p>
       <h2 id="h-h">Proven parts, one route from the sensor to your pocket</h2>
-      <p class="lede">Zigbee2MQTT handles the radio. Sensable keeps the history, raises alerts and runs rules. Pomerium stands in front, so only signed-in people on your list get through.</p>
+      <p class="lede">Zigbee2MQTT handles the radio. Sensable keeps the history, raises alerts and runs rules. Pomerium stands in front, so only signed-in people on your list see your sensors.</p>
       <ol class="stations">
         <li><div class="dot">1</div><b>Zigbee devices</b><span>sensors, plugs, valves</span></li>
         <li><div class="dot">2</div><b>USB coordinator</b><span>the radio on your host</span></li>
@@ -246,7 +246,7 @@ footer a{color:#dfeee7}
       <div>
         <p class="kicker">Hardware</p>
         <h2 id="hw-h">A small Linux box and a Zigbee stick</h2>
-        <p class="lede">Any x86-64 machine or a 64-bit Raspberry Pi 4 or 5 running Docker Engine with Compose 2.24 or later. Use a USB extension cable and keep the stick away from USB 3 ports.</p>
+        <p class="lede">Any x86-64 Linux machine or a 64-bit Raspberry Pi 4 or 5 running Docker Engine with Compose 2.24 or later. Use a USB extension cable and keep the stick away from USB 3 ports.</p>
         <ul class="list">
           <li>Reference sensor: SONOFF SNZB-02WD (temperature and humidity)</li>
           <li>Reference plug: THIRDREALITY smart plug (3RSP02028BZ)</li>
@@ -294,12 +294,12 @@ $EDITOR .env config/sensable.yaml
       <div>
         <p class="kicker">Security</p>
         <h2 id="sec-h">Fails closed by design</h2>
-        <p class="lede">Only Pomerium listens on the network. Reaching the app from outside your home needs a domain and one of: forwarded ports 80 and 443, a free Cloudflare account, or a reverse proxy you already run.</p>
+        <p class="lede">Pomerium is the only thing exposed to the Internet. Reaching the app from outside your home needs a domain and one of: forwarded ports 80 and 443, a free Cloudflare account, or a reverse proxy you already run.</p>
       </div>
       <ul class="list">
         <li>Every request carries a signed identity token. The app checks its signature, issuer, audience and expiry, and re-checks the allowlist, so a proxy mistake fails closed.</li>
         <li>MQTT stays internal, with a separate account and topic permissions for each service.</li>
-        <li>Containers run as your user, read-only, with every Linux capability dropped.</li>
+        <li>Containers run read-only as your user with Linux capabilities dropped, apart from the optional TimescaleDB database.</li>
         <li>Secrets are generated on your host and never committed.</li>
         <li>Three roles: viewers read, operators switch devices, admins manage devices, users and settings.</li>
       </ul>
